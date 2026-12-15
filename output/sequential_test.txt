@@ -1,0 +1,5 @@
+446 max ratio single/structure time (should be <1): 0.9999979785980793
+1 val 36.7 chainT 1.22 single a 2.50 s 0.500 T 1.22 handoffs 1
+2 val 40.6 chainT 1.72 single a 3.05 s 0.454 T 1.65 handoffs 2
+3 val 41.9 chainT 1.97 single a 3.32 s 0.435 T 1.86 handoffs 3
+5 val 43.0 chainT 2.21 single a 3.59 s 0.420 T 2.06 handoffs 5

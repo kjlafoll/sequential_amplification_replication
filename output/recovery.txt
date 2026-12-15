@@ -1,0 +1,32 @@
+0/360 jobs, 7 s
+30/360 jobs, 54 s
+60/360 jobs, 98 s
+90/360 jobs, 135 s
+120/360 jobs, 186 s
+150/360 jobs, 279 s
+180/360 jobs, 370 s
+210/360 jobs, 473 s
+240/360 jobs, 566 s
+270/360 jobs, 683 s
+300/360 jobs, 783 s
+330/360 jobs, 861 s
+Share of simulated evaluators (and of groups of 20) for which the true mechanism has the highest likelihood;
+mean estimated shift (true: Z .060, D .154, A -.231)
+clean     M= 25  Z: 0.57 (1.00) est +0.064 | D: 0.35 (0.75) est +0.172 | A: 0.75 (1.00) est -0.263
+clean     M= 50  Z: 0.60 (1.00) est +0.058 | D: 0.45 (0.87) est +0.162 | A: 0.82 (1.00) est -0.247
+clean     M=100  Z: 0.75 (1.00) est +0.058 | D: 0.55 (0.98) est +0.139 | A: 0.97 (1.00) est -0.243
+clean     M=200  Z: 0.80 (1.00) est +0.059 | D: 0.65 (1.00) est +0.151 | A: 1.00 (1.00) est -0.233
+clean     M=400  Z: 1.00 (1.00) est +0.063 | D: 0.90 (1.00) est +0.150 | A: 1.00 (1.00) est -0.227
+realistic M= 25  Z: 0.33 (0.49) est +0.055 | D: 0.38 (0.87) est +0.268 | A: 0.68 (1.00) est -0.249
+realistic M= 50  Z: 0.55 (0.99) est +0.055 | D: 0.42 (0.96) est +0.203 | A: 0.90 (1.00) est -0.228
+realistic M=100  Z: 0.68 (1.00) est +0.058 | D: 0.55 (0.99) est +0.185 | A: 0.95 (1.00) est -0.215
+realistic M=200  Z: 0.75 (1.00) est +0.059 | D: 0.72 (1.00) est +0.192 | A: 1.00 (1.00) est -0.211
+realistic M=400  Z: 0.78 (1.00) est +0.057 | D: 0.95 (1.00) est +0.180 | A: 1.00 (1.00) est -0.209
+selected  M= 25  Z: 0.38 (0.80) est +0.071 | D: 0.45 (0.84) est +0.285 | A: 0.65 (1.00) est -0.259
+selected  M= 50  Z: 0.40 (0.91) est +0.063 | D: 0.70 (1.00) est +0.282 | A: 0.75 (1.00) est -0.234
+selected  M=100  Z: 0.40 (0.26) est +0.050 | D: 0.88 (1.00) est +0.308 | A: 0.93 (1.00) est -0.225
+selected  M=200  Z: 0.33 (0.06) est +0.053 | D: 0.97 (1.00) est +0.306 | A: 0.90 (1.00) est -0.224
+selected  M=400  Z: 0.30 (0.00) est +0.049 | D: 1.00 (1.00) est +0.310 | A: 1.00 (1.00) est -0.220
+clean censored share 0.0 good share 0.5
+realistic censored share 0.042 good share 0.501
+selected censored share 0.04 good share 0.762

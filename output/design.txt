@@ -1,0 +1,27 @@
+(1) Accountability, chain of three, L = 1 (openness by stage, value per 100, local cost ratios)
+    team optimum (Eq. 5): openness .75 x 3, value 41.92
+    filtered, full cost: openness [0.5   0.75  0.875], value 39.58, local cost ratios [1. 1. 1.]
+    filtered, discounted: openness [0.75 0.75 0.75], value 41.92, local cost ratios [0.153 0.392 1.   ]
+    sealed, full cost: openness [0.5 0.5 0.5], value 32.47, local cost ratios [1. 1. 1.]
+    sealed, discounted: openness [0.75 0.75 0.75], value 41.92, local cost ratios [0.153 0.153 0.153]
+    L=0.25: filtered, discounted: openness [0.842 0.842 0.842] (Eq. 5: 0.842), local cost [0.077 0.138 0.25 ]
+    L=4.0: filtered, discounted: openness [0.658 0.658 0.658] (Eq. 5: 0.658), local cost [0.307 1.108 4.   ]
+    chain of 8, filtered, full cost: value 39.67, bad cases acted on per 1,000 19.4
+    single evaluator value 36.70; chain of 8 at Eq. 5 43.62
+    disjunctive panel of 3, full cost: openness [0.5 0.5 0.5], value 32.47, local cost [1. 1. 1.]
+    disjunctive panel of 3, discounted: openness [0.25 0.25 0.25], value 41.92, local cost [6.521 6.521 6.521]
+(2) Review-time budget, chain of three (sender openness .632 -> .732; receivers .632, caution 2.5)
+  t0=0.0: baseline value 39.37; receivers use [0.614 0.462] per potential case; unlimited: policy adds 0.97
+    slack 0.00: caution-only response: policy changes value by +0.28 (receiver caution [2.29 2.5 ]); optimal response: -0.13 (caution [3.14 3.84], openness [0.825 0.817])
+    slack 0.05: caution-only response: policy changes value by +0.52 (receiver caution [2.36 2.5 ]); optimal response: -0.03 (caution [3.22 3.96], openness [0.823 0.813])
+    slack 0.10: caution-only response: policy changes value by +0.75 (receiver caution [2.43 2.5 ]); optimal response: +0.07 (caution [3.3  4.08], openness [0.821 0.809])
+    slack 0.20: caution-only response: policy changes value by +0.97 (receiver caution [2.5 2.5]); optimal response: +0.26 (caution [3.46 4.32], openness [0.817 0.801])
+    concerns raised per 100 potential cases: 58.1 -> 65.5
+  t0=0.3: baseline value 39.37; receivers use [0.788 0.599] per potential case; unlimited: policy adds 0.97
+    slack 0.00: caution-only response: policy changes value by +0.10 (receiver caution [2.24 2.5 ]); optimal response: -0.26 (caution [3.08 3.83], openness [0.827 0.814])
+    slack 0.05: caution-only response: policy changes value by +0.42 (receiver caution [2.33 2.5 ]); optimal response: -0.11 (caution [3.18 3.98], openness [0.824 0.809])
+    slack 0.10: caution-only response: policy changes value by +0.72 (receiver caution [2.42 2.5 ]); optimal response: +0.03 (caution [3.29 4.14], openness [0.821 0.804])
+    slack 0.20: caution-only response: policy changes value by +0.97 (receiver caution [2.5 2.5]); optimal response: +0.28 (caution [3.5  4.45], openness [0.817 0.794])
+    concerns raised per 100 potential cases: 58.1 -> 65.5
+(3) Joint versus common optimum for k-of-n rules
+    108 cases; largest gain from unequal openness 0.0000 per 100 at n=3, k=1, v0a=0.75, L=0.25

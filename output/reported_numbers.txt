@@ -1,0 +1,45 @@
+Baseline: neutral accuracy 0.867 | at .632 g,b 0.928 0.234 | policy adds 0.03 0.117
+Eq 3: chain of three ratio 2.63 | Eq 4: disjunctive panel of two ratio 48.9 bad per good
+Eq 5: pi=0.5 c=1 L=1.00: one z*=0.500 V*=36.70 | chain3 z*=0.750 V*=41.92 | panel3 z*=0.250 V*=41.92 | maj3 z*=0.500 V*=45.17
+Eq 5: pi=0.1 c=1 L=9.00: one z*=0.207 V*=2.99 | chain3 z*=0.604 V*=6.92 | panel3 z*=0.104 V*=3.94 | maj3 z*=0.354 V*=7.32
+Eq 5: pi=0.1 c=0.1 L=0.90: one z*=0.514 V*=7.48 | chain3 z*=0.757 V*=8.44 | panel3 z*=0.257 V*=8.49 | maj3 z*=0.507 V*=9.08
+Eq 5: pi=0.5 c=4 L=4.00: one z*=0.315 V*=24.61 | chain3 z*=0.658 V*=37.65 | panel3 z*=0.158 V*=30.57 | maj3 z*=0.408 V*=40.62
+Eq 5: pi=0.5 c=0.25 L=0.25: one z*=0.685 V*=43.65 | chain3 z*=0.842 V*=45.14 | panel3 z*=0.342 V*=46.91 | maj3 z*=0.592 V*=47.66
+Stage-specific, chain of three, senders only: ratio 4.03, value change 0.97
+Stage-specific, chain of three, receivers only: ratio 3.28, value change 1.82
+Stage-specific, chain of three, all stages: ratio 2.63, value change 2.48
+Route (rejoin), chain of three at .632: ratio 5.87
+Route (bypass), chain of three at .632: ratio 0.37
+Shared evidence sc=0.0: corr 0.00, chain3 optimum 0.750, gain over one 5.21, policy ratio 2.63
+Shared evidence sc=0.6: corr 0.21, chain3 optimum 0.750, gain over one 2.95, policy ratio 1.84
+Shared evidence sc=1.0: corr 0.40, chain3 optimum 0.750, gain over one 1.69, policy ratio 1.54
+Shared evidence sc=2.0: corr 0.65, chain3 optimum 0.750, gain over one 0.57, policy ratio 1.27
+Voice: sender .632->.732 value change at receiver .4 and .8: [np.float64(0.7), np.float64(-1.24)] | crossing 0.636
+Voice: guarded senders .35->.45, min over receiver openness .2-.95: 2.27
+Upward, three levels, no reluctance: valid reaching top 76.9, mistaken per 100 reaching top 1.10
+Upward, three levels, reluctance: valid reaching top 65.2, mistaken per 100 reaching top 0.36
+Upward, three levels, softening: valid reaching top 62.2, mistaken per 100 reaching top 3.61
+Chain momentum (independent): bad per 1,000 at 4 and 8 evaluators 2.98 0.01 | chain3 optimum 0.75
+Chain momentum (openness): bad per 1,000 at 4 and 8 evaluators 12.77 5.14 | chain3 optimum 0.691
+Chain momentum (interpretation): bad per 1,000 at 4 and 8 evaluators 12.08 2.52 | chain3 optimum 0.703
+Chain momentum (caution): bad per 1,000 at 4 and 8 evaluators 10.28 0.65 | chain3 optimum 0.753
+Chain momentum (updating): bad per 1,000 at 4 and 8 evaluators 67.17 48.82 | chain3 optimum 0.61
+Momentum strengths: chain lambda .06, delta 0.154 kappa 0.206 | second evaluator bad approval 0.299
+Committee: delta 0.912 lambda 0.368 | majority accuracy n=1..9 independent [np.float64(86.7), np.float64(95.2), np.float64(98.1), np.float64(99.2), np.float64(99.7)]
+  conformity [np.float64(86.7), np.float64(88.8), np.float64(89.1), np.float64(89.1), np.float64(89.0)] | shared (corr .40) [86.7, 89.3, 90.0, 90.4, 90.6]
+  disjunctive panel of three optimum under conformity 0.427
+Discernment x caution 0.75: neutral accuracy 0.679, share of value lost at .632 in disjunctive panel of three 0.65
+Discernment x caution 1.875: neutral accuracy 0.867, share of value lost at .632 in disjunctive panel of three 0.46
+Discernment x caution 4: neutral accuracy 0.982, share of value lost at .632 in disjunctive panel of three 0.14
+Time: approval time .632 -> .732 0.95 0.72 | rejection 1.44 1.57
+Across discernment x caution 0.75: voice chain of two 4.3, disjunctive panel of two -1.5; reluctance valid lost 13.2, mistaken filtered 4.1
+Across discernment x caution 1.875: voice chain of two 6.5, disjunctive panel of two -1.9; reluctance valid lost 11.7, mistaken filtered 0.6
+Across discernment x caution 4: voice chain of two 3.2, disjunctive panel of two -0.5; reluctance valid lost 2.9, mistaken filtered 0.0
+Shared evidence, L = 4, correlation 0.00: chain3 optimum 0.658
+Shared evidence, L = 4, correlation 0.40: chain3 optimum 0.511
+L = 1 check, sc 1.0, k=3 n=3: optimum 0.750 (accuracy held), 0.750 (discernment held), k/(n+1) = 0.750
+L = 1 check, sc 1.0, k=1 n=3: optimum 0.250 (accuracy held), 0.250 (discernment held), k/(n+1) = 0.250
+L = 1 check, sc 1.0, k=2 n=5: optimum 0.333 (accuracy held), 0.333 (discernment held), k/(n+1) = 0.333
+L = 1 check, sc 3.0, k=3 n=3: optimum 0.750 (accuracy held), 0.750 (discernment held), k/(n+1) = 0.750
+L = 1 check, sc 3.0, k=1 n=3: optimum 0.250 (accuracy held), 0.250 (discernment held), k/(n+1) = 0.250
+L = 1 check, sc 3.0, k=2 n=5: optimum 0.333 (accuracy held), 0.333 (discernment held), k/(n+1) = 0.333

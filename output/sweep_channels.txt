@@ -1,0 +1,6 @@
+('chain', 'caut') combinations 1600 violations 0
+('chain', 'interp') combinations 1600 violations 9
+('chain', 'open') combinations 1600 violations 0
+('panel', 'caut') combinations 1600 violations 0
+('panel', 'interp') combinations 1600 violations 62
+('panel', 'open') combinations 1600 violations 53

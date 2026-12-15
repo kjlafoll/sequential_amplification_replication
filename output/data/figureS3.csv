@@ -1,0 +1,339 @@
+panel,panel_title,series,x_label,y_label,x,y
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",1.0,233.55345807453642
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",2.0,54.54721777857424
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",3.0,12.739691340530847
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",4.0,2.9753989673832058
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",5.0,0.6949147179837526
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",6.0,0.16229973545199666
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",7.0,0.037905664459396256
+0,(a) Momentum and final deciders,Independent,Reviewers in the chain,"Bad cases approved by all (per 1,000)",8.0,0.00885299901510505
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",1.0,233.55345807453642
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",2.0,69.73001923638495
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",3.0,26.495458400053796
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",4.0,12.768813426366657
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",5.0,7.783895651975725
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",6.0,5.989673088875404
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",7.0,5.546456744085585
+0,(a) Momentum and final deciders,Momentum on bias,Reviewers in the chain,"Bad cases approved by all (per 1,000)",8.0,5.136036968553227
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",1.0,233.55345807453642
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",2.0,69.73001923638495
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",3.0,26.16970966199877
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",4.0,12.083198466292421
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",5.0,6.688990284697167
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",6.0,4.313600494284182
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",7.0,3.1459883676192764
+0,(a) Momentum and final deciders,Momentum on interpretation,Reviewers in the chain,"Bad cases approved by all (per 1,000)",8.0,2.5229328630783345
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",1.0,233.55345807453642
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",2.0,114.34122235523664
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",3.0,80.17527484181556
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",4.0,67.16622353851308
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",5.0,61.48225931676699
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",6.0,56.9327719174616
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",7.0,52.71993180188402
+0,(a) Momentum and final deciders,Final deciders,Reviewers in the chain,"Bad cases approved by all (per 1,000)",8.0,48.81882816499309
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.2,2.2738888442060707
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.21000000000000002,2.3466527384272213
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.22,2.4164409849672746
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.23,2.4833517350492107
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.24000000000000002,2.547479092942395
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.25,2.6089132483122333
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.26,2.667740603064228
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.27,2.724043892860886
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.28,2.777902303482438
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.29000000000000004,2.829391582194807
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.30000000000000004,2.8785841442817706
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.31,2.9255491748908122
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.32,2.9703527263362006
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.33,3.0130578109958894
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.34,3.053724489933096
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.35,3.092409957367054
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.36,3.129168621111811
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.37,3.1640521790961773
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.38,3.197109692072475
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.39,3.228387652616288
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.4,3.2579300505143296
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.41000000000000003,3.2857784346323027
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.42000000000000004,3.3119719713498696
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.43000000000000005,3.336547499644793
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.44,3.359539582903853
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.45,3.3809805575332916
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.46,3.40090057843721
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.47000000000000003,3.4193276614278623
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.48000000000000004,3.4362877226275677
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.49,3.4518046149174197
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.5,3.4659001614844476
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.51,3.4785941865139836
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.52,3.489904543070743
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.53,3.4998471382075955
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.54,3.508435955337524
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.55,3.515683073900094
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.56,3.5215986863501083
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.5700000000000001,3.5261911124924827
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.5800000000000001,3.5294668111833403
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.5900000000000001,3.5314303894137975
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.6000000000000001,3.532084608789343
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.6100000000000001,3.531430389413792
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.62,3.529466811183335
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.63,3.526191112492488
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.64,3.5215986863501083
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.65,3.515683073900094
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.66,3.50843595533753
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.67,3.4998471382075955
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.6799999999999999,3.489904543070738
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.69,3.4785941865139836
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.7,3.465900161484453
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.71,3.4518046149174255
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.72,3.4362877226275734
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.73,3.419327661427868
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.74,3.40090057843721
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.75,3.3809805575332916
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.76,3.359539582903853
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.77,3.336547499644793
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.78,3.3119719713498696
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.79,3.2857784346323085
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8,3.257930050514335
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.81,3.228387652616288
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8200000000000001,3.197109692072475
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8300000000000001,3.1640521790961773
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8400000000000001,3.129168621111811
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8500000000000001,3.092409957367054
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8600000000000001,3.053724489933102
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8700000000000001,3.0130578109958894
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8800000000000001,2.9703527263362006
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.8900000000000001,2.925549174890818
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.9000000000000001,2.8785841442817706
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.9099999999999999,2.8293915821948126
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.9199999999999999,2.777902303482438
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.9299999999999999,2.7240438928608945
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.94,2.6677406030642334
+1,(b) Voice,"Guarded senders, independent",Manager's response bias,Change in value (per 100 cases),0.95,2.6089132483122333
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.2,0.4297252303299359
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.21000000000000002,0.43910076326712044
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.22,0.44789331432580326
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.23,0.45614357096382463
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.24000000000000002,0.46388870790287484
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.25,0.47116272560842987
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.26,0.47799675191209445
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.27,0.48441931116283854
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.28,0.49045656472403465
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.29000000000000004,0.49613252614394554
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.30000000000000004,0.5014692539051495
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.31,0.50648702429325
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.32,0.5112044866102607
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.33,0.5156388026839167
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.34,0.5198057723872438
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.35,0.5237199466754703
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.36,0.5273947294681918
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.37,0.5308424695469967
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.38,0.5340745435019585
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.39,0.5371014306398578
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.4,0.5399327806619638
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.41000000000000003,0.5425774748264374
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.42000000000000004,0.5450436812286128
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.43000000000000005,0.5473389047613892
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.44,0.549470032253474
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.45,0.5514433732278903
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.46,0.5532646966728834
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.47000000000000003,0.5549392641730861
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.48000000000000004,0.5564718597097382
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.49,0.5578668164028642
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5,0.5591280404370806
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.51,0.5602590323845718
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.52,0.5612629061123542
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.53,0.5621424054383013
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.54,0.5628999186792143
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.55,0.5635374912144613
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.56,0.564056836171325
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5700000000000001,0.5644593433210616
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5800000000000001,0.5647460862600013
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5900000000000001,0.5649178279345293
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.6000000000000001,0.5649750245555438
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.6100000000000001,0.5649178279345293
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.62,0.5647460862600084
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.63,0.5644593433210687
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.64,0.564056836171325
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.65,0.5635374912144684
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.66,0.5628999186792001
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.67,0.5621424054383013
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.6799999999999999,0.5612629061123471
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.69,0.5602590323845646
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.7,0.5591280404370664
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.71,0.55786681640285
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.72,0.5564718597097453
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.73,0.554939264173079
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.74,0.5532646966728691
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.75,0.5514433732278974
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.76,0.5494700322534598
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.77,0.5473389047613892
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.78,0.5450436812286057
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.79,0.542577474826416
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8,0.5399327806619638
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.81,0.5371014306398507
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8200000000000001,0.5340745435019585
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8300000000000001,0.5308424695469895
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8400000000000001,0.5273947294681918
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8500000000000001,0.5237199466754703
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8600000000000001,0.5198057723872438
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8700000000000001,0.5156388026839238
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8800000000000001,0.5112044866102607
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8900000000000001,0.5064870242932571
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9000000000000001,0.5014692539051566
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9099999999999999,0.49613252614395265
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9199999999999999,0.49045656472402754
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9299999999999999,0.48441931116284564
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.94,0.47799675191210866
+1,(b) Voice,"Guarded senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.95,0.47116272560842987
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.2,0.6511185020646182
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.21000000000000002,0.6663494437470441
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.22,0.6801631635314054
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.23,0.6925790892377215
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.24000000000000002,0.7036146828076628
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.25,0.7132854648633946
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.26,0.7216050365359661
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.27,0.7285850985941089
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.28,0.7342354679004348
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.29000000000000004,0.7385640912179692
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.30000000000000004,0.7415770563866331
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.31,0.7432786008852277
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.32,0.7436711177911337
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.33,0.7427551591459247
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.34,0.7405294367318238
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.35,0.7369908202598585
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.36,0.732134332967449
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.37,0.7259531446189904
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.38,0.7184385618996814
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.39,0.709580016189143
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.4,0.69936504869757
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.41000000000000003,0.6877792929434801
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.42000000000000004,0.6748064545484544
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.43000000000000005,0.6604282883205637
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.44,0.6446245725939881
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.45,0.6273730807889899
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.46,0.6086495501521239
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.47000000000000003,0.5884276476327333
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.48000000000000004,0.5666789328478083
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.49,0.54337281808291
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.5,0.5184765252732537
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.51,0.49195503990409617
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.52,0.4637710617658275
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.53,0.43388495249440107
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.54,0.4022546798233273
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.55,0.36883575846892724
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.56,0.33358118756551813
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.5700000000000001,0.2964413845627012
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.5800000000000001,0.2573641154917983
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.5900000000000001,0.2162944215031215
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.6000000000000001,0.17317454157109724
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.6100000000000001,0.12794383125831477
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.62,0.08053867742425225
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.63,0.03089240875884247
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.64,-0.021064797985081984
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.65,-0.07540601619216991
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.66,-0.1322076721561094
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.67,-0.19154965256665824
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.6799999999999999,-0.2535154168634923
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.69,-0.3181921146147737
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.7,-0.38567070808560033
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.71,-0.45604610016869995
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.72,-0.5294172678572351
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.73,-0.6058874014475246
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.74,-0.6855640496674253
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.75,-0.7685592709344047
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.76,-0.8549897909562065
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.77,-0.9449771668955942
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.78,-1.0386479583301356
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.79,-1.1361339052474828
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8,-1.237572113326424
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.81,-1.3431052467643645
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8200000000000001,-1.452881728922334
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8300000000000001,-1.5670559510698234
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8400000000000001,-1.6857884895229491
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8500000000000001,-1.8092463314813345
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8600000000000001,-1.9376031098814195
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8700000000000001,-2.0710393475963706
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8800000000000001,-2.209742711326107
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.8900000000000001,-2.3539082755345664
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.9000000000000001,-2.503738796805288
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.9099999999999999,-2.659444999001254
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.9199999999999999,-2.821245869630118
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.9299999999999999,-2.989368967831396
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.94,-3.164050744419089
+1,(b) Voice,"Ready senders, independent",Manager's response bias,Change in value (per 100 cases),0.95,-3.345536874429511
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.2,0.06514180364678879
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.21000000000000002,0.06650971458416421
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.22,0.0677446247873803
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.23,0.0688499560492346
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.24000000000000002,0.069828746963843
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.25,0.07068366915016355
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.26,0.07141704139394278
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.27,0.07203084182778241
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.28,0.07252671825186496
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.29000000000000004,0.07290599668177578
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.30000000000000004,0.07316968819394987
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.31,0.07331849412539526
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.32,0.07335280967036084
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.33,0.07327272590331546
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.34,0.07307803024476556
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.35,0.07276820537370554
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.36,0.07234242657793288
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.37,0.07179955752042844
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.38,0.07113814438707777
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.39,0.0703564083680348
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.4,0.06945223640993703
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.41000000000000003,0.06842317016276667
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.42000000000000004,0.06726639302817716
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.43000000000000005,0.06597871520050091
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.44,0.06455655657242687
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.45,0.06299592735850723
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.46,0.06129240626743382
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.47000000000000003,0.05944111603088942
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.48000000000000004,0.05743669606991375
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.49,0.05527327205164312
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5,0.052944422055880125
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.51,0.05044313903597697
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.52,0.0477617892172546
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.53,0.04489206603124529
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.54,0.041824939133398686
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.55,0.03855059799310823
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.56,0.035058389481790186
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5700000000000001,0.03133674880862003
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5800000000000001,0.027373123072713668
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.5900000000000001,0.023153886602983675
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.6000000000000001,0.018664247150375957
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.6100000000000001,0.013888141873152904
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.62,0.008808121914995581
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.63,0.0034052242143829403
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.64,-0.0023411710013689913
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.65,-0.00845349879620727
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.66,-0.01495618618273653
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.67,-0.021875849141672177
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.6799999999999999,-0.029241512612635745
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.69,-0.037084856441140346
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.7,-0.04544049070172207
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.71,-0.05434626432119671
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.72,-0.06384361151274476
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.73,-0.07397794121424539
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.74,-0.08479907552030852
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.75,-0.0963617440289326
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.76,-0.1087261421132979
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.77,-0.12195856240860792
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.78,-0.13613211030739336
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.79,-0.15132751602916272
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8,-0.16763405792102049
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.81,-0.18515061412216482
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8200000000000001,-0.20398686265881594
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8300000000000001,-0.22426465352459957
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8400000000000001,-0.2461195804550158
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8500000000000001,-0.26970278506541234
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8600000000000001,-0.2951830319562916
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8700000000000001,-0.3227491005118779
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8800000000000001,-0.35261254768051487
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.8900000000000001,-0.38501090635160296
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9000000000000001,-0.42021139642452
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9099999999999999,-0.4585152407933606
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9199999999999999,-0.5002626968555077
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.9299999999999999,-0.5458389365576295
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.94,-0.5956809353729611
+1,(b) Voice,"Ready senders, corr. .65",Manager's response bias,Change in value (per 100 cases),0.95,-0.6502855641643279
+1,(b) Voice,series 4,Manager's response bias,Change in value (per 100 cases),0.0,0.0
+1,(b) Voice,series 4,Manager's response bias,Change in value (per 100 cases),1.0,0.0

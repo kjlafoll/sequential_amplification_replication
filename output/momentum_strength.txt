@@ -1,0 +1,23 @@
+open
+  k=0: chain3 opt 0.750 gain 5.21 | panel3 opt 0.250 gain 5.21 | maj3 opt 0.500 gain 8.46
+  k=0.02: chain3 opt 0.730 gain 5.20 | panel3 opt 0.263 gain 5.21 | maj3 opt 0.500 gain 8.43
+  k=0.04: chain3 opt 0.711 gain 5.15 | panel3 opt 0.276 gain 5.19 | maj3 opt 0.500 gain 8.35
+  k=0.06: chain3 opt 0.691 gain 5.07 | panel3 opt 0.290 gain 5.16 | maj3 opt 0.500 gain 8.21
+  k=0.1: chain3 opt 0.653 gain 4.81 | panel3 opt 0.315 gain 5.07 | maj3 opt 0.500 gain 7.81
+  k=0.15: chain3 opt 0.608 gain 4.30 | panel3 opt 0.347 gain 4.89 | maj3 opt 0.500 gain 7.08
+  k=0.2: chain3 opt 0.564 gain 3.58 | panel3 opt 0.378 gain 4.63 | maj3 opt 0.500 gain 6.14
+interp
+  k=0: chain3 opt 0.750 gain 5.21 | panel3 opt 0.250 gain 5.21 | maj3 opt 0.500 gain 8.46
+  k=0.1: chain3 opt 0.719 gain 5.66 | panel3 opt 0.271 gain 5.58 | maj3 opt 0.500 gain 8.29
+  k=0.2: chain3 opt 0.689 gain 5.71 | panel3 opt 0.292 gain 5.76 | maj3 opt 0.500 gain 7.84
+  k=0.4: chain3 opt 0.632 gain 5.03 | panel3 opt 0.333 gain 5.66 | maj3 opt 0.500 gain 6.38
+  k=0.6: chain3 opt 0.587 gain 3.95 | panel3 opt 0.373 gain 5.09 | maj3 opt 0.500 gain 4.58
+  k=1.0: chain3 opt 0.533 gain 2.06 | panel3 opt 0.440 gain 3.28 | maj3 opt 0.500 gain 1.60
+  k=1.5: chain3 opt 0.507 gain 0.75 | panel3 opt 0.486 gain 1.37 | maj3 opt 0.500 gain 0.23
+caut
+  k=0: chain3 opt 0.750 gain 5.21 | panel3 opt 0.250 gain 5.21 | maj3 opt 0.500 gain 8.46
+  k=0.1: chain3 opt 0.751 gain 3.13 | panel3 opt 0.250 gain 3.85 | maj3 opt 0.500 gain 7.36
+  k=0.2: chain3 opt 0.752 gain 0.67 | panel3 opt 0.249 gain 2.23 | maj3 opt 0.500 gain 6.00
+  k=0.3: chain3 opt 0.755 gain -2.08 | panel3 opt 0.248 gain 0.34 | maj3 opt 0.500 gain 4.36
+  k=0.5: chain3 opt 0.761 gain -7.96 | panel3 opt 0.244 gain -4.29 | maj3 opt 0.500 gain 0.00
+  k=0.7: chain3 opt 0.766 gain -13.55 | panel3 opt 0.238 gain -10.04 | maj3 opt 0.500 gain -6.03

@@ -1,0 +1,12 @@
+Shared evidence (accuracy fixed): 4900 comparisons; optimum moved against L in 0; value added rose in 237
+    v0a=0.75 (neutral accuracy 0.68): 221 rises, L in [0.1, 0.25, 4, 10], largest rise in |gain| 1.010 per 100, correlations 0.000-0.856
+    v0a=1.5 (neutral accuracy 0.82): 2 rises, L in [10], largest rise in |gain| 0.004 per 100, correlations 0.666-0.844
+    v0a=4.5 (neutral accuracy 0.99): 14 rises, L in [0.1, 10], largest rise in |gain| 0.025 per 100, correlations 0.000-0.012
+Shared evidence (discernment fixed): 4900 comparisons; optimum moved against L in 0; value added rose in 1853
+    v0a=0.75 (neutral accuracy 0.68): 447 rises, L in [0.1, 0.25, 0.5, 2, 4, 10], largest rise in |gain| 2.490 per 100, correlations 0.000-0.860
+    v0a=1.5 (neutral accuracy 0.82): 259 rises, L in [0.1, 0.25, 0.5, 2, 4, 10], largest rise in |gain| 2.478 per 100, correlations 0.202-0.860
+    v0a=1.875 (neutral accuracy 0.87): 186 rises, L in [0.1, 0.25, 0.5, 2, 4, 10], largest rise in |gain| 2.466 per 100, correlations 0.333-0.859
+    v0a=3.0 (neutral accuracy 0.95): 387 rises, L in [0.1, 0.25, 0.5, 1, 2, 4, 10], largest rise in |gain| 2.404 per 100, correlations 0.000-0.859
+    v0a=4.5 (neutral accuracy 0.99): 574 rises, L in [0.1, 0.25, 0.5, 1, 2, 4, 10], largest rise in |gain| 2.824 per 100, correlations -0.000-0.857
+Momentum: 1260 comparisons; distance from the single-evaluator optimum rose in 24, by at most 0.018
+Discernment and caution: 18776 comparisons; share of value lost rose with discernment in 1111; by L: {0.1: 377, 0.25: 347, 0.5: 288, 2: 21, 4: 30, 10: 48}

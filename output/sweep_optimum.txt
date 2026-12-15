@@ -1,0 +1,6 @@
+('chain', 'open') cases 18 direction kept 18 attenuated 18 exceptions []
+('chain', 'interp') cases 18 direction kept 18 attenuated 18 exceptions []
+('chain', 'caut') cases 18 direction kept 18 attenuated 6 exceptions [(1, 0.3), (1.875, 0.2), (1.875, 0.3), (3, 0.1), (3, 0.2), (3, 0.3)]
+('panel', 'open') cases 24 direction kept 21 attenuated 24 exceptions [(0.5, 0.4), (1, 0.4), (1.875, 0.4)]
+('panel', 'interp') cases 24 direction kept 24 attenuated 24 exceptions []
+('panel', 'caut') cases 12 direction kept 12 attenuated 5 exceptions [(1.875, 0.5), (3, 0.2), (3, 0.5), (5, 0.2), (5, 0.5), (8, 0.2)]

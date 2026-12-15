@@ -1,0 +1,18 @@
+(1) stages differ: min(chain ratio / stage ratio) = 1.1388 (>=1); max |numerical - closed-form joint optimum| = 1.17e-07 over 672 interior cases; max increase of best response when another stage opens = 0.00e+00 (<=0)
+    example chain, v = 0.6/0.75/0.9: openness [0.9375 0.75   0.625 ] | disjunctive panel [0.0625 0.25   0.375 ]
+(2) cost per evaluation, L = 1 (openness by stage, value per 100)
+    e=0: chain3 [0.75 0.75 0.75] V=41.92 | sequential panel3 [0.25 0.25 0.25] V=41.92
+    e=0.02: chain3 [0.7129 0.7501 0.7685] V=37.56 | sequential panel3 [0.287 0.25  0.231] V=37.56
+    e=0.05: chain3 [0.6693 0.7485 0.7911] V=31.16 | sequential panel3 [0.331 0.251 0.209] V=31.16
+    e=0.1: chain3 [0.6116 0.7446 0.8219] V=20.76 | sequential panel3 [0.388 0.255 0.178] V=20.76
+(2b) updating, chain of 2: optimum 0.580 (independent 0.667); share of independent gain retained 0.837
+(2b) updating, chain of 3: optimum 0.610 (independent 0.750); share of independent gain retained 0.806
+(2b) updating, chain of 4: optimum 0.624 (independent 0.800); share of independent gain retained 0.780
+(2b) updating, chain of 6: optimum 0.638 (independent 0.857); share of independent gain retained 0.749
+(2b) updating, chain of 8: optimum 0.652 (independent 0.889); share of independent gain retained 0.753
+(3) diagnostics {'s_open': 0.692, 'delta': 0.154, 'kappa': 0.206, 'b0': 0.234, 'tgt': 0.299}
+    Baseline {'g': 0.928, 'b': 0.234, 'up_g': 0.953, 'up_b': 0.953, 'lo_g': 1.443, 'lo_b': 1.443}
+    Openness {'g': 0.948, 'b': 0.299, 'up_g': 0.815, 'up_b': 0.815, 'lo_g': 1.523, 'lo_b': 1.523}
+    Interpretation {'g': 0.953, 'b': 0.299, 'up_g': 0.865, 'up_b': 1.042, 'lo_g': 1.332, 'lo_b': 1.552}
+    Caution {'g': 0.893, 'b': 0.299, 'up_g': 0.657, 'up_b': 0.657, 'lo_g': 0.979, 'lo_b': 0.979}
+(4) chain3 base value 39.37; sender openness .632->.732 adds 0.97; break-even receiver discernment loss 6.1%; 5% loss alone -0.72; both 0.18

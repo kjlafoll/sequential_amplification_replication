@@ -1,0 +1,1276 @@
+panel,panel_title,series,x_label,y_label,x,y
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.0,1.58
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.02,1.6438729851359768
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.04,1.7750673372990908
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.06,1.8367981967640366
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.08,1.66750393368009
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.1,1.810540588222407
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.12000000000000001,1.8886674856359744
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.14,1.8277308308553115
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.16,1.9249133412848138
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.18,1.9914716640001342
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.19999999999999998,2.0480682805906247
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.21999999999999997,2.067087792504809
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.23999999999999996,2.159404684544091
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.25999999999999995,2.070254348753806
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.27999999999999997,2.062215402964079
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.3,2.009033435896677
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.32,2.1087230794650424
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.34,2.1293406337777028
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.36000000000000004,2.102981003415463
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.38000000000000006,2.007402448215529
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.4000000000000001,1.986029972733496
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.4200000000000001,2.002181450945129
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.4400000000000001,1.9782053142947493
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.46000000000000013,2.17621357398457
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.48000000000000015,2.3335858920121924
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.5000000000000001,1.9651696172571191
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.5200000000000001,1.7130228020621283
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.5400000000000001,1.7033062957712553
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.5600000000000002,1.6585995551757393
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.5800000000000002,1.703813237632597
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.6000000000000002,1.7495471998579188
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.6200000000000002,2.064054828889173
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.6400000000000002,1.9217913444651833
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.6600000000000003,1.8833899322352843
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.6800000000000003,2.1872814634499185
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.7000000000000003,2.2937390782555154
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.7200000000000003,2.4025103996482504
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.7400000000000003,2.344818921449591
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.7600000000000003,2.126745895606149
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.7800000000000004,2.1654289868560634
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.8000000000000004,2.19584590700476
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.8200000000000004,2.0372721149128448
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.8400000000000004,1.9556492737863482
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.8600000000000004,1.9604607588909972
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.8800000000000004,1.8418527030503427
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.9000000000000005,1.8429552309192851
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.9200000000000005,1.8714585701616595
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.9400000000000005,1.8914912240694286
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.9600000000000005,1.8348907710989817
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,0.9800000000000005,1.9338594286742201
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.0000000000000004,2.0748894679826995
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.0200000000000005,2.1352642703609446
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.0400000000000005,2.0345490418890453
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.0600000000000005,2.1530203001561072
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.0800000000000005,2.097105972672835
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.1000000000000005,2.2364380596615536
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.1200000000000006,2.099864429568663
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.1400000000000006,2.2441896216696744
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.1600000000000006,2.2563522207071474
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.1800000000000006,2.094752459036219
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.2000000000000006,2.0653603699884924
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.2200000000000006,2.0880115876278933
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.2400000000000007,2.141590108782322
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.2600000000000007,2.0176877320729893
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.2800000000000007,1.8760815338822459
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.3000000000000007,1.9193070492014699
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.3200000000000007,1.8682986853590835
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.3400000000000007,1.9166042083714692
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.3600000000000008,2.039016489329075
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.3800000000000008,1.8208427438327826
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.4000000000000008,1.8718186562813586
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.4200000000000008,2.0600098913421703
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.4400000000000008,2.032933241494291
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.4600000000000009,1.9332667434758453
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.4800000000000009,2.0546500857367276
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.5000000000000009,2.1054928357925045
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.520000000000001,2.2471898346919126
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.540000000000001,2.213368960782035
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.560000000000001,2.018808210815011
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.580000000000001,2.0182503392688425
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.600000000000001,1.9702007172212195
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.620000000000001,2.0948480636582816
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.640000000000001,2.137231883687872
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.660000000000001,1.921594973418325
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.680000000000001,1.7675733897053703
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.700000000000001,1.907560033887205
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.720000000000001,2.018693324573115
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.740000000000001,1.9431492394443965
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.7600000000000011,1.9580009172114345
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.7800000000000011,2.0360145334899404
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.8000000000000012,2.1172569099328986
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.8200000000000012,2.2561762696997487
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.8400000000000012,2.3074488149567993
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.8600000000000012,2.309038062650143
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.8800000000000012,2.287431418268443
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.9000000000000012,2.451735996957631
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.9200000000000013,2.1484171326834782
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.9400000000000013,2.1438083085595365
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.9600000000000013,2.1634752280209346
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,1.9800000000000013,1.976900444863233
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.0000000000000013,2.038967397407455
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.0200000000000014,1.9618623533361021
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.0400000000000014,2.098830466110885
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.0600000000000014,2.0960690632540806
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.0800000000000014,2.205701622097116
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.1000000000000014,2.393072137781602
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.1200000000000014,2.4622265587123287
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.1400000000000015,2.3533808869237824
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.1600000000000015,2.154223892252686
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.1800000000000015,2.4171898521568096
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.2000000000000015,2.416450759257606
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.2200000000000015,2.334072970505688
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.2400000000000015,2.3694740035460953
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.2600000000000016,2.3574043535900513
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.2800000000000016,2.4929154683021415
+0,(a) One evaluation as evidence accumulation,Good case: evidence drifts up on average,,,2.3000000000000016,2.5
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.0,1.58
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.02,1.5640345475326842
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.04,1.6969815507490078
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.06,1.7868579910575104
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.08,1.8742409070345245
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.1,2.0881704359831397
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.12000000000000001,1.902678768427164
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.14,1.799013875407142
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.16,1.5972438928892245
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.18,1.5670053870772427
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.19999999999999998,1.693251897772709
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.21999999999999997,1.6751479979298096
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.23999999999999996,1.730276029460227
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.25999999999999995,1.4450525335166136
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.27999999999999997,1.4508505473090354
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.3,1.307589402685671
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.32,1.5436673776793461
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.34,1.654086776849954
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.36000000000000004,1.7733450683154943
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.38000000000000006,1.7501631410535485
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.4000000000000001,1.8218349550689215
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.4200000000000001,1.8998746740418524
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.4400000000000001,1.8361687818649108
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.46000000000000013,1.7508297540505757
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.48000000000000015,1.7195984313620454
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.5000000000000001,1.6189745870631027
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.5200000000000001,1.519922300574274
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.5400000000000001,1.4648469706321052
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.5600000000000002,1.346833147746523
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.5800000000000002,1.4402082625572563
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.6000000000000002,1.199487568560071
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.6200000000000002,1.3009568417345878
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.6400000000000002,1.1974883830940513
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.6600000000000003,1.1052808141356536
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.6800000000000003,0.8992421792637004
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.7000000000000003,0.8638432631895359
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.7200000000000003,0.8138186366611657
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.7400000000000003,0.8258945798753982
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.7600000000000003,0.7354074950210789
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.7800000000000004,0.7336666210538035
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.8000000000000004,0.9760099087359826
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.8200000000000004,1.0188512002262553
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.8400000000000004,0.9227191771118612
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.8600000000000004,1.0425092287133073
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.8800000000000004,1.0092939976624857
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.9000000000000005,1.0782805303756022
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.9200000000000005,1.1499361028083102
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.9400000000000005,1.0796310587660651
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.9600000000000005,0.7916471829380183
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,0.9800000000000005,0.7274815360364898
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.0000000000000004,0.7904691099746454
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.0200000000000005,0.7217133807627776
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.0400000000000005,0.768793016620098
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.0600000000000005,0.8923209444694498
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.0800000000000005,0.8003716873641725
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.1000000000000005,0.9595111222137496
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.1200000000000006,1.1738689087374057
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.1400000000000006,1.3114690496091153
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.1600000000000006,1.4612903851748111
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.1800000000000006,1.6014008263356194
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.2000000000000006,1.9052407979715815
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.2200000000000006,1.9165254991773966
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.2400000000000007,1.9018202330007339
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.2600000000000007,1.9721124860573636
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.2800000000000007,1.8286743006506367
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.3000000000000007,1.594021936084388
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.3200000000000007,1.454287172383396
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.3400000000000007,1.4919758694875969
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.3600000000000008,1.5438757145088122
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.3800000000000008,1.3116017809009795
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.4000000000000008,1.0302397888152404
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.4200000000000008,0.9705305240589204
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.4400000000000008,0.928935316506345
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.4600000000000009,0.906977267975419
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.4800000000000009,0.9869222557056267
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.5000000000000009,1.1457056517801534
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.520000000000001,1.1633593380480591
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.540000000000001,1.2350060397775537
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.560000000000001,1.0651211310273427
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.580000000000001,0.8837660562690879
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.600000000000001,0.9021752019287139
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.620000000000001,0.9811727593653159
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.640000000000001,1.068879093858874
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.660000000000001,1.1377054701396043
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.680000000000001,1.2336043795886709
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.700000000000001,1.3331313579097828
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.720000000000001,1.070334927362556
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.740000000000001,0.9515082086145653
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.7600000000000011,1.000877516676152
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.7800000000000011,1.0702596752047064
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.8000000000000012,0.841417515897106
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.8200000000000012,0.9923134453058937
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.8400000000000012,0.9152532394752959
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.8600000000000012,0.8673834161952723
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.8800000000000012,0.8911072203003443
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.9000000000000012,0.9821216514999052
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.9200000000000013,0.7644483026477307
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.9400000000000013,0.889443081839784
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.9600000000000013,0.8853740288731923
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,1.9800000000000013,0.7613645390153719
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.0000000000000013,0.7074350380048285
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.0200000000000014,0.3833108142304909
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.0400000000000014,0.2767237241568586
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.0600000000000014,0.2874496337169774
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.0800000000000014,0.1721747538707582
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.1000000000000014,0.11078673012024126
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.1200000000000014,0.07503139706062986
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.1400000000000015,0.06687348850628277
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.1600000000000015,0.1962133099459184
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.1800000000000015,0.17769251498574448
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.2000000000000015,0.1259274969117365
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.2200000000000015,0.18710343484022135
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.2400000000000015,0.4657814359231843
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.2600000000000016,0.4023095947989717
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.2800000000000016,0.459839977248819
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.3000000000000016,0.22177537201838982
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.3200000000000016,0.39705693997655256
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.3400000000000016,0.4753078496344823
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.3600000000000017,0.6487941862768125
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.3800000000000017,0.6254418047200345
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.4000000000000017,0.462965413352051
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.4200000000000017,0.5732787232653858
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.4400000000000017,0.664844453959338
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.4600000000000017,0.5272266371431816
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.4800000000000018,0.30392215652788673
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.5000000000000018,0.35243902918967895
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.520000000000002,0.3132005409378936
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.540000000000002,0.6676165838495327
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.560000000000002,0.5657490174834874
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.580000000000002,0.47599902389625703
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.600000000000002,0.44533459176295453
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.620000000000002,0.1948599376577531
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.640000000000002,0.05412404421234293
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.660000000000002,0.2716720475204559
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.680000000000002,0.2380924742416314
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.700000000000002,0.1370533364592766
+0,(a) One evaluation as evidence accumulation,Bad case: evidence drifts down on average,,,2.720000000000002,0.0
+0,(a) One evaluation as evidence accumulation,series 2,,,0.0,1.58
+0,(a) One evaluation as evidence accumulation,series 2,,,1.2266666666666666,2.5
+0,(a) One evaluation as evidence accumulation,series 3,,,0.0,1.58
+0,(a) One evaluation as evidence accumulation,series 3,,,2.106666666666667,0.0
+0,(a) One evaluation as evidence accumulation,series 4,,,0.36,2.5
+0,(a) One evaluation as evidence accumulation,series 4,,,0.88,2.5
+0,(a) One evaluation as evidence accumulation,series 5,,,0.36,0.0
+0,(a) One evaluation as evidence accumulation,series 5,,,0.88,0.0
+0,(a) One evaluation as evidence accumulation,series 6,,,0.0,1.58
+0,(a) One evaluation as evidence accumulation,series 7,,,0.0,1.83
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.001,0.003833123966098205
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.003,0.011456383709270497
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.005,0.01902268287354233
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.007,0.026532447065236737
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.009000000000000001,0.0339860987105696
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.011,0.04138405707941129
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.013000000000000001,0.04872673830887071
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.015,0.05601455542670305
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.017,0.06324791837454283
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.019000000000000003,0.07042723403096307
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.021,0.07755290623436241
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.023,0.0846253358056812
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.025,0.09164492057094756
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.027000000000000003,0.09861205538365546
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.029,0.10552713214697512
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.031,0.11239053983579779
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.033,0.1192026645186157
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.035,0.1259638893792384
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.037000000000000005,0.13267459473834706
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.039,0.1393351580748875
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.041,0.14594595404730368
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.043000000000000003,0.15250735451461211
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.045,0.15901972855731916
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.047,0.16548344249818178
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.049,0.17189885992281356
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.051000000000000004,0.1782663417001361
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.053000000000000005,0.18458624600267837
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.055,0.19085892832672374
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.057,0.1970847415123069
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.059000000000000004,0.2032640357630611
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.061,0.20939715866591724
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.063,0.21548445521065576
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.065,0.22152626780931234
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.067,0.22752293631543874
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.069,0.23347479804321955
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.07100000000000001,0.2393821877864463
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.07300000000000001,0.2452454378373497
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.075,0.25106487800529104
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.077,0.2568408356353142
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.079,0.26257363562655894
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.081,0.2682636004505361
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.083,0.27391105016926764
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.085,0.279516302453289
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.08700000000000001,0.28507967259951944
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.089,0.2906014735489962
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.091,0.29608201590447897
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.093,0.30152160794792016
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.095,0.3069205556578065
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.097,0.3122791627263702
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.099,0.31759773057667184
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.101,0.3228765583795553
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.10300000000000001,0.3281159430704765
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.10500000000000001,0.33331617936620556
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.107,0.3384775597814055
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.109,0.34360037464508547
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.111,0.3486849121169323
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.113,0.3537314582035195
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.115,0.35874029677439495
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.117,0.3637117095780491
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.11900000000000001,0.3686459762577629
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.121,0.3735433743673381
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.123,0.3784041793867097
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.125,0.3832286647374417
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.127,0.3880171017981072
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.129,0.39276975991955343
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.131,0.39748690644005275
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.133,0.4021688067003409
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.135,0.4068157240585419
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.137,0.41142791990498234
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.139,0.4160056536768948
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.14100000000000001,0.42054918287301096
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.14300000000000002,0.4250587630680462
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.14500000000000002,0.42953464792707535
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.147,0.4339770892198019
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.149,0.4383863368347201
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.151,0.44276263879317074
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.153,0.447106241263293
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.155,0.45141738857387104
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.157,0.45569632322807785
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.159,0.45994328591711586
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.161,0.4641585155337563
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.163,0.4683422491857764
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.165,0.4724947222092973
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.167,0.4766161681820214
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.169,0.4807068189363715
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.171,0.48476690457253097
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.17300000000000001,0.48879665347138757
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.17500000000000002,0.49279629230737915
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.177,0.4967660460612449
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.179,0.5007061380326804
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.181,0.5046167898528977
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.183,0.508498221497093
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.185,0.5123506512968194
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.187,0.5161742959522694
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.189,0.5199693705444626
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.191,0.5237360885473457
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.193,0.5274746618397994
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.195,0.5311853007175575
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.197,0.5348682139050348
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.199,0.5385236085670695
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.201,0.5421516903205751
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.203,0.5457526632461067
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.20500000000000002,0.5493267298993411
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.20700000000000002,0.5528740913224697
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.20900000000000002,0.5563949470555078
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.211,0.5598894951475192
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.213,0.5633579321677551
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.215,0.5668004532167125
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.217,0.5702172519371081
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.219,0.573608520524771
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.221,0.5769744497394532
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.223,0.5803152289155606
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.225,0.5836310459728029
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.227,0.5869220874267637
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.229,0.5901885383993924
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.231,0.5934305826294177
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.233,0.5966484024826824
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.23500000000000001,0.5998421789624017
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.23700000000000002,0.6030120917193446
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.23900000000000002,0.6061583190619393
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.241,0.6092810379663036
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.243,0.6123804240861994
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.245,0.615456651762913
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.247,0.6185098940350624
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.249,0.6215403226483303
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.251,0.6245481080651253
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.253,0.6275334194741703
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.255,0.6304964248000192
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.257,0.6334372907125027
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.259,0.6363561826361038
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.261,0.6392532647592628
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.263,0.6421287000436133
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.265,0.644982650233148
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.267,0.6478152758633174
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.269,0.6506267362700605
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.271,0.6534171895987662
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.273,0.6561867928131699
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.275,0.6589357017041829
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.277,0.6616640708986552
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.279,0.6643720538680732
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.281,0.667059802937193
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.28300000000000003,0.6697274692926083
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.28500000000000003,0.6723752029912553
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.28700000000000003,0.6750031529688524
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.28900000000000003,0.6776114670482789
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.291,0.6802002919478893
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.293,0.6827697732897671
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.295,0.685320055607915
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.297,0.6878512823563862
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.299,0.6903635959173523
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.301,0.6928571376091138
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.303,0.6953320476940482
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.305,0.6977884653865005
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.307,0.7002265288606135
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.309,0.7026463752581005
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.311,0.7050481406959592
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.313,0.7074319602741291
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.315,0.7097979680830898
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.317,0.7121462972114044
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.319,0.7144770797532057
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.321,0.7167904468156261
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.323,0.7190865285261729
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.325,0.7213654540400477
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.327,0.7236273515474116
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.329,0.7258723482805957
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.331,0.7281005705212583
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.333,0.7303121436074879
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.335,0.7325071919408536
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.337,0.7346858389934031
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.339,0.7368482073146075
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.341,0.7389944185382551
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.343,0.7411245933892929
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.34500000000000003,0.7432388516906183
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.34700000000000003,0.7453373123698179
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.34900000000000003,0.7474200934658585
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.35100000000000003,0.7494873121357254
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.353,0.7515390846610145
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.355,0.7535755264544708
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.357,0.7555967520664826
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.359,0.7576028751915231
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.361,0.7595940086745474
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.363,0.7615702645173388
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.365,0.7635317538848093
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.367,0.7654785871112534
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.369,0.7674108737065533
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.371,0.7693287223623391
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.373,0.7712322409581038
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.375,0.7731215365672703
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.377,0.7749967154632148
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.379,0.7768578831252443
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.381,0.7787051442445306
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.383,0.780538602729999
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.385,0.7823583617141727
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.387,0.784164523558974
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.389,0.7859571898614834
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.391,0.7877364614596528
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.393,0.7895024384379788
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.395,0.7912552201331321
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.397,0.7929949051395453
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.399,0.7947215913149586
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.401,0.7964353757859245
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.403,0.7981363549532715
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.405,0.7998246244975266
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.40700000000000003,0.8015002793842962
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.40900000000000003,0.80316341386961
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.41100000000000003,0.8048141215052211
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.41300000000000003,0.8064524951438691
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.41500000000000004,0.8080786269445035
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.41700000000000004,0.8096926083774667
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.419,0.8112945302296398
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.421,0.8128844826095496
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.423,0.8144625549524365
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.425,0.8160288360252858
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.427,0.817583413931821
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.429,0.8191263761174592
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.431,0.8206578093742303
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.433,0.8221777998456584
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.435,0.8236864330316087
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.437,0.8251837937930955
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.439,0.8266699663570567
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.441,0.8281450343210904
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.443,0.829609080658159
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.445,0.8310621877212547
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.447,0.8325044372480329
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.449,0.83393591036541
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.451,0.8353566875941263
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.453,0.8367668488532753
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.455,0.8381664734647998
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.457,0.8395556401579531
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.459,0.8409344270737281
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.461,0.8423029117692525
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.463,0.8436611712221509
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.465,0.845009281834876
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.467,0.846347319439005
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.46900000000000003,0.8476753592995061
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.47100000000000003,0.8489934761189715
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.47300000000000003,0.8503017440418198
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.47500000000000003,0.8516002366584668
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.47700000000000004,0.8528890270094645
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.47900000000000004,0.8541681875896098
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.481,0.8554377903520227
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.483,0.8566979067121935
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.485,0.8579486075519995
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.487,0.8591899632236929
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.489,0.8604220435538574
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.491,0.8616449178473364
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.493,0.8628586548911317
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.495,0.8640633229582716
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.497,0.8652589898116527
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.499,0.8664457227078509
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.501,0.8676235884009041
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.503,0.8687926531460687
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.505,0.8699529827035445
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.507,0.8711046423421749
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.509,0.8722476968431186
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.511,0.8733822105034924
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.513,0.8745082471399891
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.515,0.8756258700924662
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.517,0.8767351422275095
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.519,0.877836125941969
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.521,0.8789288831664693
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.523,0.8800134753688919
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.525,0.8810899635578344
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.527,0.8821584082860414
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.529,0.8832188696538105
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.531,0.8842714073123732
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.533,0.8853160804672502
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.535,0.8863529478815821
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.537,0.8873820678794343
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.539,0.8884034983490781
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.541,0.8894172967462465
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.543,0.8904235200973668
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.545,0.8914222250027679
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.547,0.8924134676398641
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.549,0.8933973037663148
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.551,0.8943737887231618
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.553,0.8953429774379413
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.555,0.896304924427774
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.557,0.8972596838024318
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.559,0.8982073092673812
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.561,0.8991478541268048
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5630000000000001,0.9000813712865984
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5650000000000001,0.9010079132573486
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5670000000000001,0.9019275321572856
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5690000000000001,0.9028402797152151
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5710000000000001,0.9037462072734276
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5730000000000001,0.9046453657905875
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5750000000000001,0.9055378058445982
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.5770000000000001,0.9064235776354481
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.579,0.9073027309880339
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.581,0.9081753153549639
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.583,0.9090413798193383
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.585,0.9099009730975117
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.587,0.9107541435418331
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.589,0.9116009391433644
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.591,0.9124414075345817
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.593,0.9132755959920534
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.595,0.9141035514391006
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.597,0.9149253204484352
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.599,0.9157409492447808
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.601,0.916550483707472
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.603,0.9173539693730361
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.605,0.9181514514377535
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.607,0.9189429747602005
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.609,0.9197285838637728
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.611,0.9205083229391897
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.613,0.9212822358469797
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.615,0.9220503661199478
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.617,0.9228127569656246
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.619,0.9235694512686963
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.621,0.9243204915934164
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.623,0.925065920186002
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.625,0.9258057789770073
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.627,0.9265401095836846
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.629,0.9272689533123244
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.631,0.9279923511605781
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.633,0.928710343819766
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.635,0.9294229716771639
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.637,0.9301302748182771
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.639,0.9308322930290938
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.641,0.9315290657983231
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.643,0.9322206323196173
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.645,0.9329070314937754
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.647,0.933588301930932
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.649,0.9342644819527288
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.651,0.9349356095944704
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.653,0.9356017226072636
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.655,0.9362628584601409
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.657,0.9369190543421684
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.659,0.9375703471645376
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.661,0.9382167735626411
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.663,0.9388583698981348
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.665,0.9394951722609812
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.667,0.9401272164714816
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.669,0.940754538082289
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.671,0.9413771723804097
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.673,0.9419951543891874
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.675,0.9426085188702725
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.677,0.9432173003255792
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.679,0.9438215329992246
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.681,0.9444212508794562
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.683,0.9450164877005626
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.685,0.945607276944772
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.687,0.9461936518441353
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.6890000000000001,0.9467756453823951
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.6910000000000001,0.9473532902968415
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.6930000000000001,0.947926619080153
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.6950000000000001,0.9484956639822251
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.6970000000000001,0.9490604570119835
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.6990000000000001,0.949621029939185
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.7010000000000001,0.9501774142962044
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.7030000000000001,0.9507296413798088
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.705,0.9512777422529171
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.707,0.951821747746348
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.709,0.9523616884605538
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.711,0.9528975947673423
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.713,0.9534294968115843
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.715,0.9539574245129101
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.717,0.9544814075673921
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.719,0.9550014754492154
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.721,0.9555176574123354
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.723,0.9560299824921236
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.725,0.9565384795070008
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.727,0.9570431770600583
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.729,0.9575441035406663
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.731,0.9580412871260716
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.733,0.958534755782982
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.735,0.9590245372691395
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.737,0.9595106591348816
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.739,0.959993148724692
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.741,0.9604720331787368
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.743,0.960947339434393
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.745,0.961419094227763
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.747,0.9618873240951779
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.749,0.9623520553746916
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.751,0.9628133142075608
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.753,0.9632711265397167
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.755,0.9637255181232236
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.757,0.9641765145177279
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.759,0.9646241410918956
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.761,0.9650684230248397
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.763,0.965509385307536
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.765,0.9659470527442292
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.767,0.966381449953828
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.769,0.9668126013712898
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.771,0.9672405312489959
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.773,0.9676652636581142
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.775,0.9680868224899554
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.777,0.9685052314573144
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.779,0.9689205140958062
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.781,0.9693326937651885
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.783,0.9697417936506765
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.785,0.9701478367642467
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.787,0.9705508459459312
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.789,0.9709508438651028
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.791,0.97134785302175
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.793,0.9717418957477423
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.795,0.9721329942080871
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.797,0.9725211704021759
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.799,0.9729064461650219
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.801,0.9732888431684884
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.803,0.9736683829225078
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.805,0.974045086776291
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.807,0.9744189759195294
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.809,0.9747900713835859
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.811,0.975158394042678
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8130000000000001,0.9755239646150525
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8150000000000001,0.9758868036641505
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8170000000000001,0.9762469315997643
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8190000000000001,0.9766043686791849
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8210000000000001,0.9769591350083425
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8230000000000001,0.9773112505429367
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8250000000000001,0.977660735089559
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8270000000000001,0.9780076083068074
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8290000000000001,0.9783518897063919
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8310000000000001,0.9786935986542318
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.8330000000000001,0.9790327543715457
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.835,0.979369375935932
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.837,0.9797034822824425
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.839,0.9800350922046474
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.841,0.9803642243556919
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.843,0.9806908972493469
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.845,0.9810151292610483
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.847,0.9813369386289322
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.849,0.9816563434548607
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.851,0.9819733617054394
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.853,0.9822880112130284
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.855,0.9826003096767456
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.857,0.9829102746634618
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.859,0.9832179236087892
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.861,0.9835232738180623
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.863,0.9838263424673106
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.865,0.9841271466042257
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.867,0.9844257031491197
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.869,0.9847220288958767
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.871,0.9850161405128984
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.873,0.9853080545440406
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.875,0.9855977874095446
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.877,0.9858853554069604
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.879,0.9861707747120639
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.881,0.986454061379766
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.883,0.9867352313450165
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.885,0.9870143004237003
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.887,0.9872912843135263
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.889,0.9875661985949117
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.891,0.9878390587318571
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.893,0.9881098800728172
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.895,0.9883786778515637
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.897,0.9886454671880429
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.899,0.9889102630892249
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.901,0.9891730804499492
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.903,0.9894339340537617
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.905,0.9896928385737462
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.907,0.9899498085733504
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.909,0.9902048585072043
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.911,0.9904580027219341
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.913,0.9907092554569685
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.915,0.9909586308453403
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.917,0.9912061429144808
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.919,0.991451805587009
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.921,0.9916956326815151
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.923,0.9919376379133373
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.925,0.992177834895334
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.927,0.9924162371386486
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.929,0.99265285805347
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.931,0.9928877109497874
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.933,0.9931208090381379
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.935,0.9933521654303504
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.937,0.9935817931402832
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9390000000000001,0.9938097050845552
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9410000000000001,0.9940359140832736
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9430000000000001,0.9942604328607543
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9450000000000001,0.9944832740462375
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9470000000000001,0.9947044501745986
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9490000000000001,0.9949239736870534
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9510000000000001,0.9951418569318572
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9530000000000001,0.9953581121649999
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9550000000000001,0.9955727515508958
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9570000000000001,0.9957857871630663
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.9590000000000001,0.9959972309848212
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.961,0.9962070949099311
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.963,0.9964153907432971
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.965,0.9966221302016148
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.967,0.9968273249140334
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.969,0.9970309864228093
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.971,0.9972331261839562
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.973,0.9974337555678889
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.975,0.9976328858600632
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.977,0.9978305282616104
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.979,0.998026693889968
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.981,0.998221393779504
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.983,0.9984146388821388
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.985,0.9986064400679601
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.987,0.9987968081258354
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.989,0.9989857537640181
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.991,0.9991732876107502
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.993,0.9993594202148598
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.995,0.9995441620463552
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.997,0.999727523497013
+1,(b) What response bias does (Equation A1),Good case ($g$),Response bias ($z/a$),Probability the case is passed,0.999,0.9999095148809632
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.001,9.048511903670402e-05
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.003,0.0002724765029869487
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.005,0.00045583795364479194
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.007,0.0006405797851401809
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.009000000000000001,0.0008267123892498481
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.011,0.0010142462359818529
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.013000000000000001,0.0012031918741645217
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.015,0.0013935599320398216
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.017,0.0015853611178612034
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.019000000000000003,0.0017786062204959419
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.021,0.001973306110032013
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.023,0.002169471738389542
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.025,0.002367114139936846
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.027000000000000003,0.0025662444321111247
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.029,0.0027668738160438184
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.031,0.0029690135771906737
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.033,0.003172675085966555
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.035,0.0033778697983850286
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.037000000000000005,0.0035846092567027744
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.039,0.0037929050900688322
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.041,0.004002769015178753
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.043000000000000003,0.004214212836933657
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.045,0.004427248449104273
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.047,0.004641887834999954
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.049,0.004858143068142753
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.051000000000000004,0.005076026312946554
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.053000000000000005,0.005295549825401327
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.055,0.005516725953762529
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.057,0.005739567139245701
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.059000000000000004,0.005964085916726282
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.061,0.006190294915444703
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.063,0.006418206859716791
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.065,0.006647834569649501
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.067,0.006879190961862067
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.069,0.00711228905021255
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.07100000000000001,0.007347141946529885
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.07300000000000001,0.0075837628613514094
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.075,0.007822165104665975
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.077,0.008062362086662625
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.079,0.008304367318484938
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.081,0.008548194412991006
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.083,0.008793857085519191
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.085,0.009041369154659593
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.08700000000000001,0.009290744543031366
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.089,0.009541997278065859
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.091,0.009795141492795664
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.093,0.010050191426649606
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.095,0.01030716142625372
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.097,0.010566065946238233
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.099,0.010826919550050666
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.101,0.011089736910775003
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.10300000000000001,0.011354532811957098
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.10500000000000001,0.011621322148436197
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.107,0.011890119927182828
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.109,0.012160941268142923
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.111,0.012433801405088315
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.113,0.012708715686473656
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.115,0.012985699576299758
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.117,0.01326476865498346
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.11900000000000001,0.013545938620234017
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.121,0.013829225287936113
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.123,0.0141146445930395
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.125,0.01440221259045535
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.127,0.014691945455959341
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.129,0.01498385948710155
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.131,0.0152779711041232
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.133,0.015574296850880295
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.135,0.01587285339577423
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.137,0.016173657532689362
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.139,0.01647672618193772
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.14100000000000001,0.016782076391210734
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.14300000000000002,0.017089725336538186
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.14500000000000002,0.01739969032325436
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.147,0.01771198878697149
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.149,0.018026638294560523
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.151,0.018343656545139208
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.153,0.018663061371067737
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.155,0.01898487073895178
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.157,0.01930910275065314
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.159,0.019635775644307955
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.161,0.019964907795352642
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.163,0.02029651771755747
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.165,0.020630624064068005
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.167,0.020967245628454326
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.169,0.021306401345768198
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.171,0.021648110293608133
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.17300000000000001,0.02199239169319256
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.17500000000000002,0.02233926491044097
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.177,0.022688749457063295
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.179,0.02304086499165745
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.181,0.023395631320815083
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.183,0.02375306840023575
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.185,0.024113196335849418
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.187,0.024476035384947428
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.189,0.024841605957321964
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.191,0.025209928616414093
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.193,0.02558102408047052
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.195,0.02595491322370895
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.197,0.026331617077492264
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.199,0.026711156831511564
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.201,0.027093553834978096
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.203,0.027478829597824127
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.20500000000000002,0.027867005791912914
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.20700000000000002,0.0282581042522577
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.20900000000000002,0.028652146978250026
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.211,0.029049156134897124
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.213,0.029449154054068723
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.215,0.029852163235753258
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.217,0.03025820634932345
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.219,0.030667306234811512
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.221,0.031079485904193866
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.223,0.03149476854268558
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.225,0.03191317751004459
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.227,0.032334736341885634
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.229,0.03275946875100414
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.231,0.03318739862871011
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.233,0.03361855004617201
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.23500000000000001,0.03405294725577076
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.23700000000000002,0.03449061469246393
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.23900000000000002,0.034931576975160215
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.241,0.03537585890810431
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.243,0.0358234854822721
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.245,0.03627448187677638
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.247,0.03672887346028327
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.249,0.03718668579243915
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.251,0.037647944625308426
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.253,0.03811267590482205
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.255,0.03858090577223705
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.257,0.039052660565606905
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.259,0.03952796682126316
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.261,0.04000685127530799
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.263,0.040489340865118226
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.265,0.0409754627308605
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.267,0.04146524421701795
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.269,0.04195871287392831
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.271,0.04245589645933364
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.273,0.04295682293994172
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.275,0.043461520492999145
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.277,0.04397001750787638
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.279,0.04448234258766457
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.281,0.04499852455078454
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.28300000000000003,0.045518592432607814
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.28500000000000003,0.046042575487089885
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.28700000000000003,0.04657050318841572
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.28900000000000003,0.047102405232657726
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.291,0.047638311539446115
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.293,0.048178252253651965
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.295,0.04872225774708284
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.297,0.049270358620191156
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.299,0.04982258570379555
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.301,0.05037897006081508
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.303,0.05093954298801653
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.305,0.05150433601777487
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.307,0.052073380919846944
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.309,0.052646709703158524
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.311,0.05322435461760486
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.313,0.05380634815586469
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.315,0.05439272305522799
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.317,0.05498351229943747
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.319,0.055578749120543884
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.321,0.056178467000775376
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.323,0.05678269967442083
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.325,0.05739148112972744
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.327,0.058004845610812636
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.329,0.058622827619590166
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.331,0.05924546191771099
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.333,0.05987278352851853
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.335,0.06050482773901878
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.337,0.061141630101865296
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.339,0.06178322643735887
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.341,0.06242965283546249
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.343,0.06308094565783158
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.34500000000000003,0.06373714153985909
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.34700000000000003,0.06439827739273637
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.34900000000000003,0.06506439040552953
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.35100000000000003,0.06573551804727111
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.353,0.06641169806906796
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.355,0.06709296850622458
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.357,0.06777936768038273
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.359,0.06847093420167688
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.361,0.06916770697090625
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.363,0.06986972518172281
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.365,0.070577028322836
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.367,0.07128965618023403
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.369,0.07200764883942178
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.371,0.0727310466876756
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.373,0.07345989041631527
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.375,0.07419422102299267
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.377,0.07493407981399802
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.379,0.07567950840658343
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.381,0.07643054873130373
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.383,0.07718724303437528
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.385,0.07794963388005213
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.387,0.07871776415302031
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.389,0.07949167706081031
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.391,0.08027141613622718
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.393,0.08105702523979953
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.395,0.08184854856224659
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.397,0.0826460306269639
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.399,0.08344951629252795
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.401,0.08425905075521924
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.403,0.08507467955156472
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.405,0.08589644856089933
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.40700000000000003,0.08672440400794645
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.40900000000000003,0.08755859246541832
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.41100000000000003,0.08839906085663561
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.41300000000000003,0.0892458564581669
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.41500000000000004,0.09009902690248812
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.41700000000000004,0.0909586201806617
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.419,0.09182468464503613
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.421,0.09269726901196597
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.423,0.09357642236455191
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.425,0.09446219415540184
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.427,0.09535463420941251
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.429,0.09625379272657233
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.431,0.09715972028478495
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.433,0.09807246784271435
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.435,0.09899208674265139
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.437,0.09991862871340167
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.439,0.1008521458731953
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.441,0.10179269073261867
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.443,0.10274031619756811
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.445,0.10369507557222594
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.447,0.1046570225620587
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.449,0.10562621127683819
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.451,0.10660269623368517
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.453,0.10758653236013595
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.455,0.10857777499723206
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.457,0.10957647990263318
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.459,0.11058270325375354
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.461,0.11159650165092203
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.463,0.11261793212056574
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.465,0.1136470521184179
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.467,0.1146839195327498
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.46900000000000003,0.11572859268762686
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.47100000000000003,0.1167811303461895
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.47300000000000003,0.11784159171395854
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.47500000000000003,0.1189100364421655
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.47700000000000004,0.11998652463110808
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.47900000000000004,0.12107111683353078
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.481,0.12216387405803089
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.483,0.12326485777249047
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.485,0.12437412990753381
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.487,0.12549175286001085
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.489,0.12661778949650754
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.491,0.12775230315688135
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.493,0.12889535765782506
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.495,0.13004701729645554
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.497,0.1312073468539313
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.499,0.13237641159909574
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.501,0.13355427729214916
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.503,0.13474101018834722
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.505,0.1359366770417284
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.507,0.13714134510886827
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.509,0.13835508215266348
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.511,0.13957795644614251
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.513,0.1408100367763071
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.515,0.14205139244800044
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.517,0.14330209328780655
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.519,0.14456220964797725
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.521,0.1458318124103903
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.523,0.14711097299053558
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.525,0.14839976334153326
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.527,0.14969825595818012
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.529,0.15100652388102856
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.531,0.1523246407004939
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.533,0.153652680560995
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.535,0.15499071816512397
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.537,0.15633882877784908
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.539,0.15769708823074755
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.541,0.15906557292627188
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.543,0.16044435984204683
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.545,0.16183352653520025
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.547,0.1632331511467247
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.549,0.16464331240587377
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.551,0.1660640896345899
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.553,0.1674955627519671
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.555,0.1689378122787453
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.557,0.17039091934184106
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.559,0.1718549656789095
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.561,0.17333003364294342
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5630000000000001,0.1748162062069044
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5650000000000001,0.1763135669683913
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5670000000000001,0.17782220015434155
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5690000000000001,0.17934219062576984
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5710000000000001,0.18087362388254077
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5730000000000001,0.18241658606817904
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5750000000000001,0.18397116397471414
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.5770000000000001,0.18553744504756356
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.579,0.18711551739045026
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.581,0.18870546977036007
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.583,0.19030739162253318
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.585,0.19192137305549636
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.587,0.19354750485613081
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.589,0.19518587849477895
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.591,0.19683658613039004
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.593,0.19849972061570373
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.595,0.2001753755024734
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.597,0.2018636450467284
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.599,0.20356462421407548
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.601,0.2052784086850415
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.603,0.2070050948604547
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.605,0.2087447798668678
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.607,0.21049756156202115
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.609,0.21226353854034716
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.611,0.2140428101385165
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.613,0.2158354764410259
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.615,0.21764163828582733
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.617,0.21946139727000089
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.619,0.2212948557554693
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.621,0.22314211687475574
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.623,0.2250032845367853
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.625,0.22687846343272958
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.627,0.22876775904189603
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.629,0.23067127763766082
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.631,0.23258912629344675
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.633,0.23452141288874662
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.635,0.2364682461151906
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.637,0.23842973548266116
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.639,0.24040599132545257
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.641,0.24239712480847675
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.643,0.24440324793351734
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.645,0.24642447354552915
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.647,0.24846091533898554
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.649,0.2505126878642745
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.651,0.2525799065341417
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.653,0.25466268763018207
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.655,0.2567611483093818
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.657,0.25887540661070707
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.659,0.2610055814617449
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.661,0.2631517926853925
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.663,0.26531416100659694
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.665,0.2674928080591465
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.667,0.26968785639251236
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.669,0.27189942947874174
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.671,0.27412765171940423
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.673,0.27637264845258847
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.675,0.2786345459599524
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.677,0.28091347147382717
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.679,0.2832095531843738
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.681,0.28552292024679427
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.683,0.2878537027885956
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.685,0.2902020319169102
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.687,0.29256803972587087
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.6890000000000001,0.2949518593040408
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.6910000000000001,0.2973536247418997
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.6930000000000001,0.2997734711393866
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.6950000000000001,0.30221153461349953
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.6970000000000001,0.30466795230595184
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.6990000000000001,0.30714286239088645
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.7010000000000001,0.30963640408264775
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.7030000000000001,0.31214871764361385
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.705,0.31467994439208485
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.707,0.317230226710233
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.709,0.3197997080521105
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.711,0.3223885329517211
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.713,0.3249968470311475
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.715,0.3276247970087447
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.717,0.33027253070739154
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.719,0.33294019706280703
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.721,0.33562794613192676
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.723,0.3383359291013448
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.725,0.34106429829581697
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.727,0.3438132071868301
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.729,0.3465828104012337
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.731,0.3493732637299395
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.733,0.35218472413668245
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.735,0.35501734976685206
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.737,0.3578712999563866
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.739,0.36074673524073714
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.741,0.36364381736389606
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.743,0.3665627092874973
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.745,0.3695035751999807
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.747,0.37246658052582965
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.749,0.37545189193487455
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.751,0.37845967735166974
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.753,0.38149010596493765
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.755,0.3845433482370871
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.757,0.3876195759138006
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.759,0.3907189620336965
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.761,0.3938416809380606
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.763,0.39698790828065555
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.765,0.40015782103759834
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.767,0.40335159751731764
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.769,0.4065694173705822
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.771,0.40981146160060766
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.773,0.41307791257323623
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.775,0.41636895402719704
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.777,0.41968477108443925
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.779,0.42302555026054683
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.781,0.426391479475229
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.783,0.42978274806289196
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.785,0.43319954678328754
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.787,0.43664206783224513
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.789,0.4401105048524809
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.791,0.4436050529444923
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.793,0.4471259086775303
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.795,0.4506732701006591
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.797,0.4542473367538933
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.799,0.457848309679425
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.801,0.4614763914329305
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.803,0.46513178609496536
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.805,0.4688146992824424
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.807,0.47252533816020054
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.809,0.4762639114526542
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.811,0.4800306294555375
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8130000000000001,0.4838257040477306
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8150000000000001,0.4876493487031806
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8170000000000001,0.4915017785029071
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8190000000000001,0.49538321014710246
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8210000000000001,0.4992938619673197
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8230000000000001,0.5032339539387554
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8250000000000001,0.5072037076926208
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8270000000000001,0.5112033465286127
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8290000000000001,0.515233095427469
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8310000000000001,0.5192931810636288
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.8330000000000001,0.5233838318179787
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.835,0.5275052777907024
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.837,0.5316577508142236
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.839,0.5358414844662436
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.841,0.5400567140828839
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.843,0.544303676771922
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.845,0.548582611426129
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.847,0.5528937587367069
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.849,0.5572373612068291
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.851,0.5616136631652799
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.853,0.5660229107801983
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.855,0.5704653520729246
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.857,0.5749412369319536
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.859,0.579450817126989
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.861,0.5839943463231053
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.863,0.5885720800950177
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.865,0.5931842759414578
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.867,0.597831193299659
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.869,0.6025130935599473
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.871,0.6072302400804466
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.873,0.6119828982018926
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.875,0.6167713352625582
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.877,0.6215958206132904
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.879,0.6264566256326619
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.881,0.6313540237422371
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.883,0.636288290421951
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.885,0.6412597032256053
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.887,0.6462685417964805
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.889,0.6513150878830676
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.891,0.6563996253549146
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.893,0.6615224402185947
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.895,0.6666838206337945
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.897,0.6718840569295232
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.899,0.6771234416204446
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.901,0.6824022694233283
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.903,0.6877208372736298
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.905,0.6930794443421934
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.907,0.69847839205208
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.909,0.7039179840955213
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.911,0.7093985264510039
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.913,0.7149203274004807
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.915,0.7204836975467112
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.917,0.7260889498307329
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.919,0.7317363995494639
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.921,0.737426364373441
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.923,0.7431591643646859
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.925,0.7489351219947092
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.927,0.7547545621626505
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.929,0.7606178122135534
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.931,0.7665252019567804
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.933,0.7724770636845615
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.935,0.7784737321906877
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.937,0.7845155447893443
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9390000000000001,0.7906028413340829
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9410000000000001,0.7967359642369393
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9430000000000001,0.8029152584876934
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9450000000000001,0.8091410716732763
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9470000000000001,0.8154137539973221
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9490000000000001,0.8217336582998646
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9510000000000001,0.8281011400771865
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9530000000000001,0.8345165575018182
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9550000000000001,0.8409802714426811
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9570000000000001,0.8474926454853883
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.9590000000000001,0.8540540459526967
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.961,0.8606648419251123
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.963,0.8673254052616527
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.965,0.8740361106207616
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.967,0.880797335481384
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.969,0.8876094601642023
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.971,0.8944728678530248
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.973,0.9013879446163447
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.975,0.9083550794290525
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.977,0.9153746641943191
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.979,0.9224470937656373
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.981,0.9295727659690368
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.983,0.936752081625457
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.985,0.943985444573297
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.987,0.9512732616911291
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.989,0.9586159429205889
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.991,0.96601390128943
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.993,0.9734675529347632
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.995,0.9809773171264574
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.997,0.9885436162907295
+1,(b) What response bias does (Equation A1),Bad case ($b$),Response bias ($z/a$),Probability the case is passed,0.999,0.9961668760339016
+1,(b) What response bias does (Equation A1),series 2,Response bias ($z/a$),Probability the case is passed,0.632,0.0
+1,(b) What response bias does (Equation A1),series 2,Response bias ($z/a$),Probability the case is passed,0.632,1.0
+1,(b) What response bias does (Equation A1),series 3,Response bias ($z/a$),Probability the case is passed,0.732,0.0
+1,(b) What response bias does (Equation A1),series 3,Response bias ($z/a$),Probability the case is passed,0.732,1.0
+1,(b) What response bias does (Equation A1),series 4,Response bias ($z/a$),Probability the case is passed,0.632,0.9283520206075012
+1,(b) What response bias does (Equation A1),series 4,Response bias ($z/a$),Probability the case is passed,0.732,0.9283520206075012
+1,(b) What response bias does (Equation A1),series 5,Response bias ($z/a$),Probability the case is passed,0.732,0.9283520206075012
+1,(b) What response bias does (Equation A1),series 5,Response bias ($z/a$),Probability the case is passed,0.732,0.9582884840808505
+1,(b) What response bias does (Equation A1),series 6,Response bias ($z/a$),Probability the case is passed,0.632,0.23355345807453645
+1,(b) What response bias does (Equation A1),series 6,Response bias ($z/a$),Probability the case is passed,0.732,0.23355345807453645
+1,(b) What response bias does (Equation A1),series 7,Response bias ($z/a$),Probability the case is passed,0.732,0.23355345807453645
+1,(b) What response bias does (Equation A1),series 7,Response bias ($z/a$),Probability the case is passed,0.732,0.3507763581922683
